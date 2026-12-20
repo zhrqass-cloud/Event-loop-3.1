@@ -13,3 +13,13 @@
 // timer
 
 // your code
+
+
+
+
+
+setTimeout(()=>{console.log('timer')})
+Promise.resolve.then(()=> consol.log('promis'));
+
+console.log('sync');
+

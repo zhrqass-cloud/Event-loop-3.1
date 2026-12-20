@@ -17,5 +17,12 @@ function heavyWork() {
 }
 
 console.log("Start");
-heavyWork();
+
+setTimeout(()=>{
+  heavyWork();
+
+})
+
 console.log("Page is responsive");
+
+

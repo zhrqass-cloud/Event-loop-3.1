@@ -10,21 +10,21 @@
 const order = [];
 
 setTimeout(() => {
-  order.push("A");
+  order.push("A");//Macrotask
   Promise.resolve().then(() => order.push("B"));
 }, 0);
 
 setTimeout(() => order.push("C"), 0);
 
 Promise.resolve().then(() => {
-  order.push("D");
+  order.push("D");//Microtask
   setTimeout(() => order.push("E"), 0);
 });
 
-order.push("F");
+order.push("F"); //Synchronous
 
 // Write your prediction: the labels in the order they run.
-const prediction = [];
+const prediction = ["F","D","A","B","C","E"];
 
 setTimeout(() => {
   console.log(prediction.join(" ") === order.join(" ") ? "Correct!" : "Wrong. Think about the order and try again.");

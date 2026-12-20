@@ -12,3 +12,20 @@
 // done
 
 // your code
+
+
+
+let count =0;
+
+const timerId = setInterval(()=>{
+    count +1;
+    console.log(count);
+
+
+    if (count===5){
+        clearInterval(timerId)
+        console.log('done');
+    }
+},1000)
+
+
